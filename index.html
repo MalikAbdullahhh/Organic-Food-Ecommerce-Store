@@ -1283,15 +1283,15 @@
                 <p>Just Sign Up & Register it now to become member.</p>
               </div>
               <div class="col-md-5 p-3">
-                <form>
+                <form data-fw-contact="organic-grocery" data-fw-success="You're in! Your 25% discount details are on the way."><input type="hidden" name="subject" value="Discount sign-up (25% off first purchase)"><input type="hidden" name="message" value="Signed up for the 25% first-purchase discount.">
                   <div class="mb-3">
                     <label for="name" class="form-label d-none">Name</label>
                     <input type="text"
-                      class="form-control form-control-md rounded-0" name="name" id="name" placeholder="Name">
+                      class="form-control form-control-md rounded-0" name="name" id="name" required minlength="2" placeholder="Name">
                   </div>
                   <div class="mb-3">
                     <label for="email" class="form-label d-none">Email</label>
-                    <input type="email" class="form-control form-control-md rounded-0" name="email" id="email" placeholder="Email Address">
+                    <input type="email" class="form-control form-control-md rounded-0" name="email" id="email" required placeholder="Email Address">
                   </div>
                   <div class="d-grid gap-2">
                     <button type="submit" class="btn btn-dark btn-md rounded-0">Submit</button>
@@ -2304,5 +2304,6 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ENjdO4Dr2bkBIFxQpeoTz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe" crossorigin="anonymous"></script>
     <script src="js/plugins.js"></script>
     <script src="js/script.js"></script>
-  </body>
+    <script src="js/fw-contact.js" defer></script>
+</body>
 </html>
