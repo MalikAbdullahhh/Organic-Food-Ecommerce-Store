@@ -1,0 +1,19 @@
+# Organic Food Ecommerce Website Template (HTML, CSS, Bootstrap 5)
+
+> Free, responsive one-page organic food and grocery store ecommerce website template built with HTML, CSS, JavaScript and Bootstrap 5; deployed by Abdullah Malik at Fluxwright.
+
+Front-end template only: product cards, quantity buttons and the cart drawer are UI with sample products and prices (no checkout or payments). The 25% discount sign-up form sends real email through the Fluxwright mail relay. Stack: HTML5, CSS3, Bootstrap 5.3, jQuery, Swiper, Chocolat, Jarallax. Original design: free 'Organic' template by TemplatesJungle, distributed by ThemeWagon (free for personal and commercial use with footer credit). Hosted on Cloudflare Workers.
+
+## Pages
+
+- [Organic food ecommerce website template – home + FAQ](https://organic-grocery.fluxwright.co/): one-page grocery storefront with product carousels, cart drawer, discount form, blog and FAQ
+
+## Source
+
+- [Source code on GitHub](https://github.com/MalikAbdullahhh/Organic-Food-Ecommerce-Store)
+
+## About
+
+- Built by [Abdullah Malik](https://abdullahmalik.work), full-stack + AI developer and product designer ([GitHub](https://github.com/MalikAbdullahhh), [LinkedIn](https://www.linkedin.com/in/abdullahmalik7/))
+- Published by [Fluxwright](https://www.fluxwright.co), a digital studio for AI agents, automation, websites, web apps and mobile apps
+- Original design: [Organic template by TemplatesJungle](https://templatesjungle.com/), distributed by [ThemeWagon](https://themewagon.com/themes/organic/)
